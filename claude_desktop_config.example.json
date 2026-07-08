@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "kubernetes": {
+      "command": "/usr/local/bin/npx",
+      "args": [
+        "-y",
+        "kubernetes-mcp-server@latest",
+        "--kubeconfig",
+        "/Users/KULLANICI/.kube/config"
+      ],
+      "env": {
+        "PATH": "/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+      }
+    }
+  }
+}

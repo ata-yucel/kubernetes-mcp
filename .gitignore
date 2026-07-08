@@ -1,0 +1,26 @@
+# Sırlar ve cluster kimlik bilgileri; repoya eklenmemelidir
+*.kubeconfig
+kubeconfig
+.kube/
+*.crt
+*.key
+*.pem
+*.p12
+.env
+.env.*
+
+# Yedekler
+*.backup
+*.backup-*
+claude_desktop_config*.backup*
+
+# Kişisel Claude Desktop config (repoda yalnızca .example olan bulunmalıdır)
+claude_desktop_config.json
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# Node
+node_modules/
+npm-debug.log*
